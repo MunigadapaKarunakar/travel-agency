@@ -1,6 +1,6 @@
 # TravelEase - Travel Agency Website
 
-## 📌 Project Overview
+## Project Overview
 This is a simple **Travel Agency Website** built as part of a job selection task.  
 It is designed with **Bootstrap 5**, minimal custom CSS, and contains **three pages**:
 
@@ -10,7 +10,7 @@ It is designed with **Bootstrap 5**, minimal custom CSS, and contains **three pa
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 - HTML5
 - CSS3
 - Bootstrap 5 (CDN)
@@ -18,7 +18,7 @@ It is designed with **Bootstrap 5**, minimal custom CSS, and contains **three pa
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 ```
 travel-agency/
 ├─ index.html        (Home page)
@@ -31,7 +31,7 @@ travel-agency/
 
 ---
 
-## 🚀 Features
+##  Features
 - Responsive Navbar  
 - Hero section with background image  
 - Destinations displayed in Bootstrap **cards**  
@@ -40,7 +40,7 @@ travel-agency/
 
 ---
 
-## 📧 Contact Form Setup
+##  Contact Form Setup
 1. Go to [Formspree](https://formspree.io/).  
 2. Create a free account and get your **form endpoint** (e.g., `https://formspree.io/f/abcd1234`).  
 3. Replace `YOUR_FORM_ID` inside `contact.html` with your endpoint.  
@@ -48,7 +48,7 @@ travel-agency/
 
 ---
 
-## 🌐 Deployment
+##  Deployment
 You can deploy the site easily using:
 
 ### Option 1: GitHub Pages
@@ -64,7 +64,7 @@ You can deploy the site easily using:
 
 ---
 
-## 📝 How to Explain in Interview
+## How to Explain in Interview
 *"This is a Travel Agency Website with three pages. The Home page has a hero banner and intro, the Destinations page lists travel spots using Bootstrap cards, and the Contact page has a responsive form using Formspree. I built it using Bootstrap 5 components and minimal CSS, ensuring mobile responsiveness."*
 
 ---
